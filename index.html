@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="王宥珵的個人電子名片">
+  <title>王宥珵 — 個人名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#home" class="logo" aria-label="首頁">Y<span>C</span></a>
+    <div class="top-actions">
+      <button id="language" class="tiny-button" type="button">EN</button>
+      <button id="theme" class="tiny-button theme-button" type="button" aria-label="切換深淺主題">◐</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="intro">
+      <div class="intro-note" data-reveal>
+        <span class="note-line"></span>
+        <p data-i18n="note">PERSONAL CARD / 2026</p>
+      </div>
+      <div class="intro-copy" data-reveal>
+        <p class="kicker" data-i18n="hello">嗨，我是</p>
+        <h1>王宥珵</h1>
+        <p class="roman">YU-CHENG<br>WANG</p>
+        <p class="intro-text" data-i18n="intro">台北醫學大學牙醫系學生。<br>喜歡把認真過成一件有趣的事。</p>
+        <a href="#contact" class="round-link" data-i18n="contactLink">聯絡我 <i>↘</i></a>
+      </div>
+      <div class="portrait" data-reveal aria-label="抽象化的書本、花朵與小貓插畫">
+        <div class="sun-shape"></div>
+        <div class="arch-shape"></div>
+        <svg class="line-flower" viewBox="0 0 180 260" aria-hidden="true">
+          <path d="M91 252C87 176 108 110 84 25M83 74C36 72 20 38 28 11c33 0 55 24 55 63M91 135c42-22 68-10 78 16-21 23-57 14-78-16" />
+          <path d="M83 25c19-22 49-15 56 7-17 15-40 11-56-7" />
+        </svg>
+        <div class="little-cat"><span>⌒</span><i></i><b></b></div>
+        <p class="portrait-label">softly<br>becoming</p>
+      </div>
+      <div class="scroll-cue"><span>SCROLL TO EXPLORE</span><i></i></div>
+    </section>
+
+    <section class="statement section" id="about">
+      <p class="section-label">01 / <span data-i18n="aboutNav">ABOUT</span></p>
+      <div class="statement-grid">
+        <h2 data-i18n="statementTitle">生活不是待辦清單，<br><em>是收集感受的地方。</em></h2>
+        <div class="statement-copy">
+          <p data-i18n="statementText">我正在學習照顧每一個笑容，也學著保留自己的節奏。在白袍與畫筆、課本與音樂之間，慢慢拼出我喜歡的生活樣子。</p>
+          <div class="tags"><span data-i18n="tag1">唱歌</span><span data-i18n="tag2">跳舞</span><span data-i18n="tag3">畫畫</span><span>✦ curious</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline section" id="moments">
+      <div class="timeline-header"><p class="section-label">02 / <span data-i18n="momentsNav">MOMENTS</span></p><p data-i18n="timelineLead">正在努力，也正在好好生活。</p></div>
+      <div class="timeline-list">
+        <article class="entry" data-reveal><p class="entry-number">01</p><div class="entry-title"><h3 data-i18n="entry1Title">牙醫系的日常</h3><p data-i18n="entry1Text">學習精準，也練習溫柔。</p></div><span class="entry-date">NOW</span></article>
+        <article class="entry" data-reveal><p class="entry-number">02</p><div class="entry-title"><h3 data-i18n="entry2Title">站上舞台的時候</h3><p data-i18n="entry2Text">唱歌、跳舞，享受和大家一起發光。</p></div><span class="entry-date">2026</span></article>
+        <article class="entry" data-reveal><p class="entry-number">03</p><div class="entry-title"><h3 data-i18n="entry3Title">畫下生活碎片</h3><p data-i18n="entry3Text">用色彩記住那些平凡卻很好的瞬間。</p></div><span class="entry-date">ONGOING</span></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="section-label">03 / CONTACT</p>
+      <div class="contact-main">
+        <h2 data-i18n="contactTitle">要不要<br><em>一起喝杯咖啡？</em></h2>
+        <div class="contact-details">
+          <a href="https://www.instagram.com/yc._.1110_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><span>yc._.1110_ ↗</span></a>
+          <a href="tel:0981046597"><small data-i18n="phone">PHONE</small><span>0981 046 597 ↗</span></a>
+          <a href="mailto:hello@example.com"><small>EMAIL</small><span>hello@example.com ↗</span></a>
+        </div>
+      </div>
+      <p class="closing" data-i18n="closing">如果你也喜歡好音樂、漂亮的顏色，或一場真誠的對話，歡迎來找我。</p>
+    </section>
+  </main>
+  <footer><span>© 2026 YC WANG</span><span data-i18n="footer">MADE IN TAIPEI</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
